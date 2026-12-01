@@ -1,8 +1,15 @@
 import './globals.css'
 
+
+
+
 const RootLayout = ({ children }) => {
   return (
     <html>
+      <head>
+        <link rel="dns-prefetch" href="https://cdn.dummyjson.com" />
+        <link rel="preconnect" href="https://cdn.dummyjson.com" crossorigin/>
+      </head>
       <body className="min-h-screen p-0 m-0 flex flex-col bg-blue-500">{children}</body>
     </html>
   )
