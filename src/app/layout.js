@@ -1,3 +1,4 @@
+import Header from './components/Header'
 import './globals.css'
 
 
@@ -10,7 +11,10 @@ const RootLayout = ({ children }) => {
         <link rel="dns-prefetch" href="https://cdn.dummyjson.com" />
         <link rel="preconnect" href="https://cdn.dummyjson.com" crossorigin/>
       </head>
-      <body className="min-h-screen p-0 m-0 flex flex-col bg-blue-500">{children}</body>
+      <body className="min-h-screen p-0 m-0 flex flex-col bg-blue-500">
+        <Header />
+        {children}
+        </body>
     </html>
   )
 }
