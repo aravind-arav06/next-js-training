@@ -1,8 +1,8 @@
 const variantStyles = {
   error: {
-    container: 'bg-rose-50 border-rose-200 border-l-rose-500 text-rose-900',
-    iconColor: 'text-rose-500',
-    description: 'text-rose-800',
+    container: "bg-rose-50 border-rose-200 border-l-rose-500 text-rose-900",
+    iconColor: "text-rose-500",
+    description: "text-rose-800",
     icon: (
       <path
         strokeLinecap="round"
@@ -12,9 +12,9 @@ const variantStyles = {
     ),
   },
   warning: {
-    container: 'bg-amber-50 border-amber-200 border-l-amber-500 text-amber-900',
-    iconColor: 'text-amber-500',
-    description: 'text-amber-800',
+    container: "bg-amber-50 border-amber-200 border-l-amber-500 text-amber-900",
+    iconColor: "text-amber-500",
+    description: "text-amber-800",
     icon: (
       <path
         strokeLinecap="round"
@@ -24,9 +24,10 @@ const variantStyles = {
     ),
   },
   success: {
-    container: 'bg-emerald-50 border-emerald-200 border-l-emerald-500 text-emerald-900',
-    iconColor: 'text-emerald-500',
-    description: 'text-emerald-800',
+    container:
+      "bg-emerald-50 border-emerald-200 border-l-emerald-500 text-emerald-900",
+    iconColor: "text-emerald-500",
+    description: "text-emerald-800",
     icon: (
       <path
         strokeLinecap="round"
@@ -35,10 +36,10 @@ const variantStyles = {
       />
     ),
   },
-}
+};
 
-const Alert = ({ variant = 'error', title, description, className = '' }) => {
-  const styles = variantStyles[variant] || variantStyles.error
+const Alert = ({ variant = "error", title, description, className = "" }) => {
+  const styles = variantStyles[variant] || variantStyles.error;
 
   return (
     <div
@@ -58,11 +59,13 @@ const Alert = ({ variant = 'error', title, description, className = '' }) => {
       <div>
         {title && <h3 className="text-sm font-semibold">{title}</h3>}
         {description && (
-          <p className={`text-sm font-light mt-0.5 ${styles.description}`}>{description}</p>
+          <p className={`text-sm font-light mt-0.5 ${styles.description}`}>
+            {description}
+          </p>
         )}
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default Alert
+export default Alert;
