@@ -1,9 +1,9 @@
-import React from "react";
 import Divider from "../components/Divider";
 
-const ProductLayout = ({ children, recommendations }) => {
+const ProductLayout = ({ children, recommendations, modal }) => {
   return (
     <div>
+      {modal}
       {children}
       <Divider />
       {recommendations}
