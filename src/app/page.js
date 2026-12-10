@@ -8,6 +8,7 @@ export default async function Home() {
       <ul className="mt-4 ml-4 pl-4 font-normal text-base list-disc">
         <li>Pages and the reserved keyword for the page and layout</li>
         <li>File based routing and dynamic routing (using params to extract URL param)</li>
+        <li>Parallel Routes, Intercepting Routes and Grouping routes</li>
       </ul>
     </div>
   )
